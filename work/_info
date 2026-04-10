@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/intelFPGA/20.1
+vtestbench
+!s110 1775789942
+!i10b 1
+!s100 mIWo@jS=7GAa_aA6E]TI`3
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I<A>g2mE[WGV>;7XYoA^lc2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor
+w1775789615
+8C:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor/testbench.v
+FC:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor/testbench.v
+!i122 0
+L0 3 24
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+!s108 1775789942.000000
+!s107 C:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor/testbench.v|
+!i113 1
+Z4 o-work work
+Z5 tCvgOpt 0
+vxor_gate
+!s110 1775790051
+!i10b 1
+!s100 l><KO42=[YS>L:EQnJbbC3
+R0
+I1ML8clJmbi9^VUBe=;3m?1
+R1
+R2
+w1775788246
+8C:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor/xor_gate.v
+FC:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor/xor_gate.v
+!i122 1
+L0 15 20
+R3
+r1
+!s85 0
+31
+!s108 1775790051.000000
+!s107 C:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor/xor_gate.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Lenovo/Documents/FPGA_Demo/T09/demo1_xor/xor_gate.v|
+!i113 1
+R4
+R5
